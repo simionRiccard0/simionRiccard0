@@ -1,7 +1,6 @@
 # Riccardo Simion
 
-MSc student in Computer Engineering at the University of Padua, focusing on machine learning, robotics and data analysis.
-BSc in Computer Engineering, University of Padua.
+Computer Engineering graduate (M.Sc., University of Padova) with a broad background in artificial intelligence: machine learning and deep learning, robotics, computer vision and data analysis.
 
 My current work is on deep learning for DNA sequence classification: CNN–Transformer architectures, ensembles of heterogeneous models, and leakage-free benchmarking of genomic datasets.
 
